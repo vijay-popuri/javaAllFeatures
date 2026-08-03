@@ -9,6 +9,8 @@ public class Java15 {
 	
 	public static void main(String[] args) throws Exception {
 
+		//hidden calsses need the exact location of .class file of same package
+		
         byte[] bytes = Files.readAllBytes(
                 Paths.get("E:/java/Add.class"));
 
